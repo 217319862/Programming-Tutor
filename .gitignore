@@ -1,0 +1,24 @@
+# סביבה וירטואלית ומנהל חבילות
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# מפתחות והגדרות מקומיות
+.env
+.env.*
+!.env.example
+
+# תעודות רשת וסינון מקומיות
+*.cer
+*.crt
+*.pem
+*.key
+
+# קבצי מערכת ועורכים
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
